@@ -1,4 +1,4 @@
-# 🚀 Projeto Integrado - Clínica Odontológica (MVP)
+#  Projeto Integrado - Clínica Odontológica (MVP)
 
 Este repositório contém a infraestrutura de orquestração via **Docker Compose** para executar o sistema completo da Clínica Odontológica (Backend, Frontend e Banco de Dados MySQL). 
 
@@ -6,7 +6,7 @@ O ambiente baixa automaticamente os códigos mais recentes diretamente dos repos
 
 ---
 
-## 📋 Pré-requisitos
+## Pré-requisitos
 
 Certifique-se de ter instalado na sua máquina:
 * **Docker** (versão 20.10 ou superior)
@@ -14,7 +14,7 @@ Certifique-se de ter instalado na sua máquina:
 
 ---
 
-## ⚙️ Como Executar o Projeto
+##  Como Executar o Projeto
 
 1. Clone este repositório de infraestrutura:
    ```bash
@@ -31,7 +31,7 @@ Certifique-se de ter instalado na sua máquina:
 
 ---
 
-## 🌐 Endpoints e Acessos
+##  Endpoints e Acessos
 
 - **Frontend** (Aplicação Web / Flutter): [http://localhost:8080](http://localhost:8080)
 - **Backend** (API / FastAPI - Documentação OpenAPI): [http://localhost:8000/docs](http://localhost:8000/docs)
@@ -39,7 +39,7 @@ Certifique-se de ter instalado na sua máquina:
 
 ---
 
-## 🔑 Credenciais de Teste
+##  Credenciais de Teste
 
 | Perfil | E-mail | Senha |
 | :--- | :--- | :--- |
